@@ -1,0 +1,15 @@
+class Solution {
+public:
+    int lengthOfLongestSubstring(string s) {
+        vector<int> last(128, -1);
+        int left = 0, result = 0;
+
+        for (int right = 0; right < s.size(); right++) {
+            left = max(left, last[s[right]] + 1);
+            last[s[right]] = right;
+            result = max(result, right - left + 1);
+        }
+
+        return result;
+    }
+};
