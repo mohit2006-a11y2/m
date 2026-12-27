@@ -11,6 +11,7 @@ A collection of solved LeetCode problems indexed by topic.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mohit2006-a11y2/m/tree/main/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/mohit2006-a11y2/m/tree/main/0005-longest-palindromic-substring) |
 ## Sliding Window
 |  |
 | ------- |
@@ -30,3 +31,18 @@ A collection of solved LeetCode problems indexed by topic.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/mohit2006-a11y2/m/tree/main/0004-median-of-two-sorted-arrays) |
+
+## Two Pointers
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/mohit2006-a11y2/m/tree/main/0005-longest-palindromic-substring) |
+
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/mohit2006-a11y2/m/tree/main/0005-longest-palindromic-substring) |
+
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/mohit2006-a11y2/m/tree/main/0005-longest-palindromic-substring) |
