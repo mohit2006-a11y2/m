@@ -24,6 +24,7 @@ A collection of solved LeetCode problems indexed by topic.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/mohit2006-a11y2/m/tree/main/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/mohit2006-a11y2/m/tree/main/0011-container-with-most-water) |
 
 ## Binary Search
 |  |
@@ -39,6 +40,7 @@ A collection of solved LeetCode problems indexed by topic.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mohit2006-a11y2/m/tree/main/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/mohit2006-a11y2/m/tree/main/0011-container-with-most-water) |
 
 ## Dynamic Programming
 |  |
@@ -61,3 +63,8 @@ A collection of solved LeetCode problems indexed by topic.
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/mohit2006-a11y2/m/tree/main/0010-regular-expression-matching) |
+
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/mohit2006-a11y2/m/tree/main/0011-container-with-most-water) |
