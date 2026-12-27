@@ -47,3 +47,8 @@ A collection of solved LeetCode problems indexed by topic.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mohit2006-a11y2/m/tree/main/0005-longest-palindromic-substring) |
+
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/mohit2006-a11y2/m/tree/main/0007-reverse-integer) |
