@@ -14,6 +14,7 @@ A collection of solved LeetCode problems indexed by topic.
 | [0005-longest-palindromic-substring](https://github.com/mohit2006-a11y2/m/tree/main/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/mohit2006-a11y2/m/tree/main/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/mohit2006-a11y2/m/tree/main/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/mohit2006-a11y2/m/tree/main/0010-regular-expression-matching) |
 ## Sliding Window
 |  |
 | ------- |
@@ -43,6 +44,7 @@ A collection of solved LeetCode problems indexed by topic.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mohit2006-a11y2/m/tree/main/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/mohit2006-a11y2/m/tree/main/0010-regular-expression-matching) |
 
 ## Manacher
 |  |
@@ -54,3 +56,8 @@ A collection of solved LeetCode problems indexed by topic.
 | ------- |
 | [0007-reverse-integer](https://github.com/mohit2006-a11y2/m/tree/main/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/mohit2006-a11y2/m/tree/main/0009-palindrome-number) |
+
+## Recursion
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/mohit2006-a11y2/m/tree/main/0010-regular-expression-matching) |
