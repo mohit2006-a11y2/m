@@ -12,6 +12,7 @@ A collection of solved LeetCode problems indexed by topic.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mohit2006-a11y2/m/tree/main/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/mohit2006-a11y2/m/tree/main/0005-longest-palindromic-substring) |
+| [0006-zigzag-conversion](https://github.com/mohit2006-a11y2/m/tree/main/0006-zigzag-conversion) |
 ## Sliding Window
 |  |
 | ------- |
