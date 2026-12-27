@@ -53,3 +53,4 @@ A collection of solved LeetCode problems indexed by topic.
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/mohit2006-a11y2/m/tree/main/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/mohit2006-a11y2/m/tree/main/0009-palindrome-number) |
